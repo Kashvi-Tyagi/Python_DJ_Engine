@@ -1,0 +1,5 @@
+djenv/
+__pycache__/
+*.pyc
+*.wav
+.vscode/
